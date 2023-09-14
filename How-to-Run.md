@@ -31,7 +31,7 @@ If the package is successfully installed, we proceed to configure the connection
 
 2. Configuring sing-box for Shadowtls+Shadowsocks
 
-Next, go to the configuration file, by default this /etc/sing-box/config.json, but available when installed /etc/sing-box/config.json.example
+Next, go to the configuration file, by default this `/etc/sing-box/config.json`, but available when installed `/etc/sing-box/config.json.example`
 
 `/etc/sing-box/config.json` need to create yourself.
 
