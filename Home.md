@@ -35,9 +35,9 @@ Next, go to the configuration file, by default this /etc/sing-box/config.json, b
 `/etc/sing-box/config.json` need to create yourself.
 
 Example config.json:
-````
-> https://github.com/rezconf/Sing-box/blob/main/config.json
-````
+
+> [config.json.example](https://github.com/rezconf/Sing-box/blob/main/config.json)
+
 Configuration writes in log /tmp/sing-box.log warnings and errors, raises stocks proxy on port 1080, raises the tunnel tun0 using kmod-tun, parameter "auto_route": true defines shadows as the default route, replace the value with false if this is not required.
 
 Next, check the configuration performance:
