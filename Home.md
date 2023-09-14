@@ -138,3 +138,19 @@ reload_service() {
   start
 }
 ````
+
+We make the file executable:
+
+````
+chmod +x /etc/init.d/sing-box
+````
+
+Then add to the startup:
+
+````
+/etc/init.d/sing-box enable
+````
+````
+/etc/init.d/sing-box start
+````
+This setting is over :)
