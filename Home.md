@@ -5,3 +5,12 @@ Recommended router at least 128 MB RAM ( 256 preferably ) and a memory of more t
 
 In addition to supporting Shadowsocks, Trojan, Vless, and Socks protocols, it also supports new protocols such as ShadowTLS, Hysteria, and NaiveProxy.
 
+The manual will include:
+
+1. Setting sing-box
+
+For the ImmortalWrt version 23.05.0-rc3 , You must enter the following commands:
+
+Update the list of packages:
+
+`opkg update`
