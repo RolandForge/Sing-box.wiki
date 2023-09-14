@@ -19,6 +19,148 @@ Next, we install the necessary for work sing box kernel modules and compatibilit
 
 > opkg install kmod-inet-diag kmod-netlink-diag kmod-tun iptables-nft
 
+We are waiting for the installation to complete, the packages occupied about 1MB of memory.
+
+Next, go to the installation sing box
+
+> opkg install sing-box
+
+The package takes about 10MB, so it cannot be installed on devices with 16 MB of ROM without additional manipulations.
+If the package is successfully installed, we proceed to configure the connection.
+
+2. Configuring sing-box for Shadowtls+Shadowsocks
+
+Next, go to the configuration file, by default this /etc/sing-box/config.json, but available when installed /etc/sing-box/config.json.example
+
+`/etc/sing-box/config.json` need to create yourself.
+
+Example config.json:
+
+{
+"log": {
+	    "disabled": false,
+            "level": "warn",
+            "output": "/tmp/sing-box.log",
+            "timestamp": true
+	},
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "google",
+        "address": "tls://8.8.8.8",
+		"address_resolver": "local",
+        "detour": "proxy"		
+      },
+      {
+        "tag": "local",
+        "address": "223.5.5.5",
+        "detour": "direct"
+      },
+      {
+        "tag": "block",
+        "address": "rcode://success"
+      }
+    ],
+    "rules": [
+      {
+        "geosite": "category-ads-all",
+        "server": "block",
+		"disable_cache": true
+      },
+      {
+        "outbound": "any",
+        "server": "local"
+      },
+      {
+        "geosite": "cn",
+        "server": "local"
+      }
+	],
+    "strategy": "ipv4_only"	
+  }, 
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "inet4_address": "172.19.0.1/30",
+      "inet6_address": "fdfe:dcba:9876::1/126",
+      "auto_route": true,
+      "strict_route": false,
+      "stack": "gvisor",
+      "sniff": true
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "shadowsocks",
+      "tag": "proxy",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "XTVsAyFnREiRn5hgrjUAu8a9dSsicFKYIJM+K8+Iv8g=",  //shadowsocks node password
+      "detour": "shadowtls-out",
+      "multiplex": {
+        "enabled": true,
+        "max_connections": 4,
+        "min_streams": 4
+      }
+    },
+    {
+      "type": "shadowtls",
+      "tag": "shadowtls-out",
+      "server": "00.00.00.00",   //你的VPS的IP
+      "server_port": 443,   //shadowtls端口
+      "version": 3,
+      "password": "NZew3ZrmZjxullszmAKtfu+pZh0F1dxnIPcwlaStjyI=",   //shadowtls password
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",   //Handshake server address
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    },
+    {
+      "type": "dns",
+      "tag": "dns-out"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "protocol": "dns",
+        "outbound": "dns-out"
+      },
+      {
+        "geosite": "cn",
+        "geoip": [
+          "private",
+          "cn"
+        ],
+        "outbound": "direct"
+      },
+      {
+        "geosite": "category-ads-all",
+        "outbound": "block"
+      }
+    ],
+    "auto_detect_interface": true
+  }  
+}
+
+
+
 
 
 
