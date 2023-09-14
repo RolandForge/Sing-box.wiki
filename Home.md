@@ -36,7 +36,7 @@ Next, go to the configuration file, by default this /etc/sing-box/config.json, b
 
 Example config.json:
 
-
+> https://github.com/rezconf/Sing-box/blob/main/config.json
 
 
 
