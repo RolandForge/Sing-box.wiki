@@ -38,6 +38,21 @@ Example config.json:
 
 > https://github.com/rezconf/Sing-box/blob/main/config.json
 
+Configuration writes in log /tmp/sing-box.log warnings and errors, raises stocks proxy on port 1080, raises the tunnel tun0 using kmod-tun, parameter "auto_route": true defines shadows as the default route, replace the value with false if this is not required.
+
+Next, check the configuration performance:
+
+> sing-box check -c /etc/sing-box/config.json
+
+If everything is correct, the team will not make mistakes.
+
+Next, we check the work of proxy:
+
+> sing-box run -c /etc/sing-box/config.json
+
+If parameter "auto_route": true then the performance can be checked by opening any site that defines your IP, or in a parallel tab we run the command:
+
+> wget -qO- http://ipecho.net/plain | xargs echo
 
 
 
