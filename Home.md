@@ -110,7 +110,7 @@ CONF=./config.json   # where is the config file, it can be a relative path to $R
 #####  ONLY CHANGE THIS BLOCK  ######
 
 start_service() {
-  sleep 10 # Ожидание скачивания пакета sing-box при загрузке системы
+  sleep 10 
   procd_open_instance
   procd_set_param command $PROG run -D $RES_DIR -c $CONF
 
