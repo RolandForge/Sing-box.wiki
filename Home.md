@@ -15,3 +15,12 @@ Update the list of packages:
 
 > opkg update
 
+Next, we install the necessary for work sing box kernel modules and compatibility package with iptables:
+
+> opkg install kmod-inet-diag kmod-netlink-diag kmod-tun iptables-nft
+
+
+
+
+
+
