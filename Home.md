@@ -13,4 +13,5 @@ For the ImmortalWrt version 23.05.0-rc3 , You must enter the following commands:
 
 Update the list of packages:
 
-`opkg update`
+> opkg update
+
