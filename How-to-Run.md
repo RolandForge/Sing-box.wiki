@@ -29,7 +29,7 @@ Next, go to the installation sing box
 The package takes about 10MB, so it cannot be installed on devices with 16 MB of ROM without additional manipulations.
 If the package is successfully installed, we proceed to configure the connection.
 
-2. Configuring sing-box for **Shadowtls+Shadowsocks**
+2. Configuring sing-box for **Shadow-TLSv3+Shadowsocks**
 
 Next, go to the configuration file, by default this `/etc/sing-box/config.json`, but available when installed `/etc/sing-box/config.json.example` need to create yourself.
 ````
