@@ -81,7 +81,7 @@ If everything worked, we can add sing box to start the start, for this we enter 
 
 3. create a start-up service for sing box.
 
-Create a file /etc/init.d/sing-box as follows:
+Create a file `/etc/init.d/sing-box` as follows:
 
 ````
 #!/bin/sh /etc/rc.common
