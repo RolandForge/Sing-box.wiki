@@ -33,7 +33,7 @@ If the package is successfully installed, we proceed to configure the connection
 
 Next, go to the configuration file, by default this `/etc/sing-box/config.json`, but available when installed `/etc/sing-box/config.json.example` need to create yourself.
 ````
-nano /etc/sing-box/config.json
+/etc/sing-box/config.json
 ```` 
 
 Example config.json:
