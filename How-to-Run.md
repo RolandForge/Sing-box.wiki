@@ -4,7 +4,7 @@ Recommended router at least 128 MB RAM ( 256 preferably ) and a memory of more t
 
 [Sing-Box](https://sing-box.sagernet.org) —is a free and open-source proxy platform that allows users to bypass internet censorship and access blocked websites. It is an alternative to V2ray and XRAY. It can be used with various V2Ray clients on platforms such as Windows, macOS, Linux, Android, and iOS.
 
-In addition to supporting Shadowsocks, Trojan, Vless, and Socks protocols, it also supports new protocols such as ShadowTLSv3,Reality, Hysteria2,Tuic and NaiveProxy.
+In addition to supporting Shadowsocks, Trojan, Vless, and Socks protocols, it also supports new protocols such as ShadowTLSv3,Hysteria2,Tuic and NaiveProxy.
 
 The manual will include:
 
