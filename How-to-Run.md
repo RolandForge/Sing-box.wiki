@@ -141,9 +141,9 @@ Then add to the startup:
 
 Now, in order to activate the kill switch function on the router, so that the exchanged traffic only passes through the Singbox core, we must do the following steps:
 
-1.Click on Network → Interfaces, then click on the button of the Add new interface...
-In the opened page, we choose a name for the interface (for example, TUN0)
-In the protocol section, we select unmanagement and finally, in the device section, we select the desired connection, which is called nekoray-tun based on our configuration.
+1.Click on **Network** → **Interfaces**, then click on the button of the **Add new interface**...
+In the opened page, we choose a name for the interface (for example, **TUN0**)
+In the **protocol** section, we select **unmanagement** and finally, in the device section, we select the desired connection, which is called **nekoray-tun** based on our configuration.
 And we create the Intended interface.
 
 2.Click on Network → Firewall, in General Settings in the section Zones
