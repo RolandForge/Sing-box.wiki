@@ -143,15 +143,15 @@ Now, in order to activate the kill switch function on the router, so that the ex
 
 1.Click on **Network** → **Interfaces**, then click on the button of the **Add new interface**...
 In the opened page, we choose a name for the interface (for example, **TUN0**)
-In the **protocol** section, we select **unmanagement** and finally, in the device section, we select the desired connection, which is called **nekoray-tun** based on our configuration.
+In the **protocol** section, we select **Unmanaged** and finally, in the device section, we select the desired connection, which is called **nekoray-tun** based on our configuration.
 And we create the Intended interface.
 
-2.Click on Network → Firewall, in General Settings in the section Zones
+2.Click on Network → **Firewall**, in General Settings in the section Zones
 click on the button of the Add Zone
-In the name field, choose a name for the new zone (for exmaple Sing_box) and set the values ​​of Input, Output and Forward equal to the accept value.
-and activate the Masquerading option and set the value of Covered networks equal to the interface we created.
-And the last change that should be applied in the zones section is related to the LAN zone
-Click on the edit button in the LAN zone and set the value of Allow forward to destination zones equal to the zone that we created for the singbox.
+In the name field, choose a name for the new zone (for exmaple **Sing_box**) and set the values ​​of Input, Output and Forward equal to the accept value.
+and activate the **Masquerading** option and set the value of **Covered networks** equal to the **interface** we created.
+And the last change that should be applied in the zones section is related to the **LAN zone**
+Click on the edit button in the LAN zone and set the value of **Allow forward to destination zones** equal to the zone that we created for the **Sing_box**.
 
 
 This setting is over :)
