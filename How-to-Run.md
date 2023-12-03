@@ -148,9 +148,10 @@ And we create the Intended interface.
 
 2.Click on Network → Firewall, in General Settings in the section Zones
 click on the button of the Add Zone
-In the name field, choose a name for the new zone and set the values ​​of Input, Output and Forward equal to the accept value.
+In the name field, choose a name for the new zone (for exmaple Sing_box) and set the values ​​of Input, Output and Forward equal to the accept value.
 and activate the Masquerading option and set the value of Covered networks equal to the interface we created.
 And the last change that should be applied in the zones section is related to the LAN zone
+Click on the edit button in the LAN zone and set the value of Allow forward to destination zones equal to the zone that we created for the singbox.
 
 
 This setting is over :)
