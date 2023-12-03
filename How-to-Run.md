@@ -150,6 +150,7 @@ And we create the Intended interface.
 click on the button of the Add Zone
 In the name field, choose a name for the new zone and set the values ​​of Input, Output and Forward equal to the accept value.
 and activate the Masquerading option and set the value of Covered networks equal to the interface we created.
+And the last change that should be applied in the zones section is related to the LAN zone
 
 
 This setting is over :)
