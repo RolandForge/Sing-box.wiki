@@ -1,4 +1,4 @@
-In this guide we will install the package sing box on ImmortalWrt as a Upcoming Stable Release (Testing in progress) 23.05.0-rc3 
+In this guide we will install the package sing box on ImmortalWrt 23.05.1
 
 Recommended router at least 128 MB RAM ( 256 preferably ) and a memory of more than 16 MB, the way to install sing-box in RAM ( is suitable for devices with a small amount of ROM < 16 Mb ) will also be described.
 
@@ -10,7 +10,7 @@ The manual will include:
 
 1. Setting sing-box
 
-For the ImmortalWrt version 23.05.0-rc3 , You must enter the following commands:
+For the ImmortalWrt version 23.05.1 , You must enter the following commands:
 
 Update the list of packages:
 ````
@@ -29,7 +29,7 @@ Next, go to the installation sing box
 The package takes about 10MB, so it cannot be installed on devices with 16 MB of ROM without additional manipulations.
 If the package is successfully installed, we proceed to configure the connection.
 
-2. Configuring sing-box for **ShadowTLSv3+Vless+gRPC**
+2. Configuring sing-box for **Hysteria2+Vless+gRPC**
 
 Next, go to the configuration file, by default this `/etc/sing-box/config.json`, but available when installed `/etc/sing-box/config.json.example` need to create yourself.
 ````
@@ -53,24 +53,7 @@ Next, we check the work of proxy:
 ````
  sing-box run -c /etc/sing-box/config.json
 ````
-If parameter "`auto_route`": true then the performance can be checked by opening any site that defines your IP, or in a parallel tab we run the command:
-````
- wget -qO- http://ipecho.net/plain | xargs echo
-````
 
-If everything works, the team will issue an IP of your proxy.
-
-If "**auto_route**": false, add a route to check the connection and start checking:
-````
- ip route add 34.160.111.0/24 dev tun0
-````
-````
- wget -qO- http://ipecho.net/plain | xargs echo
-````
-Then the route can be removed:
-````
- ip route del 34.160.111.0/24
-````
 If everything worked, we can add sing box to start the start, for this we enter the commands:
 ````
 /etc/init.d/sing-box enable
