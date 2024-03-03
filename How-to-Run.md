@@ -6,7 +6,7 @@ Recommended router at least 128 MB RAM ( 256 preferably ) and a memory of more t
 
 In addition to supporting Shadowsocks, Trojan, Vless, and Socks protocols, it also supports new protocols such as ShadowTLSv3,Hysteria2,Tuic and NaiveProxy.
 
-Pay attention to this point, to install Sing-box in the router, use the builds taken for the passwall
+Pay attention to this point, to install Sing-box in the router, use the builds taken for the passwall:
 
 [openwrt-passwall-build](https://sourceforge.net/projects/openwrt-passwall-build/files/releases/)
 
