@@ -8,7 +8,7 @@ In addition to supporting Shadowsocks, Trojan, Vless, and Socks protocols, it al
 
 Pay attention to this point, to install Sing-box in the router, use the builds taken for the passwall.
 
-[openwrt-passwall-build](https://sourceforge.net/projects/openwrt-passwall-build/files/releases/)
+> [openwrt-passwall-build](https://sourceforge.net/projects/openwrt-passwall-build/files/releases/)
 
 The manual will include:
 1. Setting sing-box
