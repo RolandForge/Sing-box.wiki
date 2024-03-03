@@ -6,8 +6,10 @@ Recommended router at least 128 MB RAM ( 256 preferably ) and a memory of more t
 
 In addition to supporting Shadowsocks, Trojan, Vless, and Socks protocols, it also supports new protocols such as ShadowTLSv3,Hysteria2,Tuic and NaiveProxy.
 
-The manual will include:
+Pay attention to this point, to install Singbox in the router, use the builds taken for the passwall.
+[openwrt-passwall-build](https://sourceforge.net/projects/openwrt-passwall-build/files/releases/)
 
+The manual will include:
 1. Setting sing-box
 
 For the ImmortalWrt version 23.05.1 , You must enter the following commands:
